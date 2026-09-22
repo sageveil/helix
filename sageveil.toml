@@ -38,7 +38,9 @@
 "ui.help" = { fg = "fg", bg = "surface" }
 
 "ui.menu" = { fg = "fg", bg = "surface" }
-"ui.menu.selected" = { fg = "fg_bright", bg = "highlight", modifiers = ["bold"] }
+"ui.menu.selected" = { fg = "fg_bright", bg = "highlight", modifiers = [
+  "bold",
+] }
 "ui.menu.scroll" = { fg = "muted", bg = "surface" }
 
 "ui.virtual.ruler" = { bg = "surface" }
@@ -158,28 +160,28 @@
 "diagnostic.deprecated" = { modifiers = ["crossed_out"] }
 
 [palette]
-bg = "#101310"
+bg = "#0F120F"
 fg = "#A8AFA6"
 fg_bright = "#c3cdc0"
-surface = "#1C211E"
-overlay = "#212723"
-highlight = "#241d21"
+surface = "#181D1A"
+overlay = "#1D231F"
+highlight = "#262E27"
 border = "#4E504C"
 muted = "#8A928B"
 dim = "#6F7B6F"
 cursor = "#A8AFA6"
-cursor_text = "#101310"
+cursor_text = "#0F120F"
 
 red = "#9A6B6B"
-green = "#959C70"
-yellow = "#A69966"
+green = "#90976B"
+yellow = "#A09360"
 blue = "#8A8493"
 magenta = "#876f7f"
-cyan = "#7F9476"
+cyan = "#7C9173"
 
 red_bright = "#B08585"
-green_bright = "#9C9F7F"
-yellow_bright = "#C6B67E"
+green_bright = "#959878"
+yellow_bright = "#BCAE76"
 blue_bright = "#A39DAC"
 magenta_bright = "#947e8d"
-cyan_bright = "#9AAB90"
+cyan_bright = "#94A58A"
